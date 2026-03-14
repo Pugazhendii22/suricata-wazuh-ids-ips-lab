@@ -342,4 +342,4 @@ curl http://neverssl.com
 ## Author
 **Pugazhendi**
 - GitHub: [Pugazhendii22](https://github.com/Pugazhendii22)
-- LinkedIn: [pugazhendii22](https://linkedin.com/in/pugazhendii22)
+- LinkedIn: [pugazhendii22](https://linkedin.com/in/pugazhendi-pugal-b18b443a4)
