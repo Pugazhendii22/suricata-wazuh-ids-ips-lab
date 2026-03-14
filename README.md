@@ -322,7 +322,7 @@ curl http://neverssl.com
 ![Wazuh Dashboard](screenshots/wazuh-dashboard.png)
 
 ### Signatures Loaded
-![Signatures](screenshots/signatures-loaded.png)
+![Signatures](screenshots/wazuh-dashboard.jpg)
 
 ### IPS Blocked Traffic
 ![IPS Blocked](screenshots/ips-blocked.png)
