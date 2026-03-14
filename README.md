@@ -319,10 +319,10 @@ curl http://neverssl.com
 
 ## Screenshots
 ### Wazuh Dashboard - Suricata Alerts
-![Wazuh Dashboard](screenshots/wazuh-dashboard.png)
+![Wazuh Dashboard](screenshots/wazuh-dashboard.jpg)
 
 ### Signatures Loaded
-![Signatures](screenshots/wazuh-dashboard.jpg)
+![Signatures](screenshots/signatures-loaded.png)
 
 ### IPS Blocked Traffic
 ![IPS Blocked](screenshots/ips-blocked.png)
